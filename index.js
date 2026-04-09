@@ -127,8 +127,3 @@ for(let y=0; y<tareas.length;y++){
         
     })
 }
-
-
-
-console.log(tareas)
-console.log(tareas.length)
